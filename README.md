@@ -4,6 +4,10 @@
 
 **Find SNMP agents that answer vendor-default communities and show what that exposes — Windows account names, running processes and the credentials on their command lines, installed software, listening ports — tell read-write communities from read-only ones without changing anything, and read the SNMPv3 engine ID.**
 
+![SNMPAudit — a real run](docs/demo.svg)
+
+<sub>A real run, recorded for this README — where it ran is in the window title and under [Tested against](#tested-against).</sub>
+
 A default SNMP community is one of the most common findings in an internal test and one of the most underrated:
 on Windows the LanMgr MIB lists the accounts, on every host HOST-RESOURCES shows each process with its command
 line (backup scripts with `-Password`), and a read-write community on a network device hands over its
